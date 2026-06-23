@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Fiverr Current Page Media ZIP",
+  "version": "1.1.0",
+  "description": "Downloads audio and video samples visible in the current Fiverr gig page as one ZIP. Use only for files you have permission to download/share.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "https://www.fiverr.com/*",
+    "https://fiverr-res.cloudinary.com/*"
+  ],
+  "action": {
+    "default_title": "Download Fiverr media",
+    "default_popup": "popup.html"
+  }
+}

@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build artifacts
+*.zip
+*.crx
+*.pem
+
+# Node (just in case anyone adds tooling)
+node_modules/
+npm-debug.log*
